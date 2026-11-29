@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Platform: iPhone, on the App Store.
+- Platform: iPhone and iPad, iOS 18.0 or later, on the App Store.
 - Price: free, with every feature included. No account, no subscription, no in-app purchase.
 - In the app: a speed slider up to 400 km/h; active rear spoiler or fixed rear wing; three ride heights (Stock, Sport, Track) with a setup-delta readout; pressure, cockpit and Lab views.
 - Photo Import: traces your own car from a side-profile photo, and the same live airflow answers around that shape.
@@ -21,6 +21,7 @@ Key facts:
 - [Engineering](https://flatsixdynamics.com/engineering/): the background behind the app
 - [Notes](https://flatsixdynamics.com/notes/): release notes
 - [Support](https://flatsixdynamics.com/support/): contact and bug reports
+- [Press](https://flatsixdynamics.com/press/): press kit, fact sheet, images and clips for editorial use
 - [App Store](https://apps.apple.com/app/id6771928529): FlatSixDynamics
 
 ## Profiles

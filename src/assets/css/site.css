@@ -355,3 +355,31 @@ html[lang="de"] body { font-family: var(--serif); }
 }
 .engineering ul { padding-left: 1.1rem; }
 .engineering li { margin-bottom: 0.6rem; }
+
+/* ---- Press kit ---- */
+.press .lede { font-size: 1.1rem; }
+.facts {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin: 1rem 0 1.5rem;
+}
+.facts th,
+.facts td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.5rem 0.75rem 0.5rem 0;
+    border-top: 1px solid var(--rule);
+}
+.facts th {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+    width: 9rem;
+}
+.press-files { font-size: 0.95rem; }
+@media (max-width: 34rem) {
+    .facts th { white-space: normal; width: 6.5rem; }
+}
